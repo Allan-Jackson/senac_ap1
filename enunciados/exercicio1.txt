@@ -1,0 +1,33 @@
+EXERCÍCIO 1:
+Divisão de Conta em um Bar
+
+ENUNCIADO:
+Um grupo de amigos foi a um bar e, ao final, recebeu a 
+conta total. Eles decidiram dividir o valor igualmente 
+entre todos, mas alguns amigos consumiram itens extras 
+(como sobremesas ou bebidas especiais) e precisam pagar 
+um valor adicional proporcional ao que consumiram.
+Regras do problema:
+O programa deve solicitar:
+1) O valor total da conta.
+2) O número de pessoas no grupo.
+3) Para cada pessoa, o valor extra que ela consumiu 
+(pode ser zero).
+4) O valor base por pessoa é calculado dividindo o valor total igualmente entre todos.
+O valor final de cada pessoa será: 
+Valor Final = Valor Base + Valor Extra
+Valor Final = Valor Base+Valor Extra
+O programa deve exibir o valor que cada pessoa deve 
+pagar
+Exemplo:
+Digite o valor total da conta: 200
+Digite o número de pessoas: 4
+Digite o valor extra da pessoa 1: 0
+Digite o valor extra da pessoa 2: 10
+Digite o valor extra da pessoa 3: 5
+Digite o valor extra da pessoa 4: 0
+--- Resultado ---
+Pessoa 1: R$ 50.00
+Pessoa 2: R$ 60.00
+Pessoa 3: R$ 55.00
+Pessoa 4: R$ 50.00
