@@ -1,0 +1,11 @@
+EXERCÍCIO 2:
+Divisão de Conta em um Bar
+
+ENUNCIADO:
+Escreva um programa em Java para calcular a média aritmética de 3 notas.
+O programa deve solicitar (via teclado as notas, calcular e apresentar a média obtida.
+
+Regras do problema:
+1) obter as notas;
+2) calcular a média;
+3) exibir o resultado para o usuário;
