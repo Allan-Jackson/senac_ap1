@@ -1,0 +1,16 @@
+EXERCÍCIO 3:
+Conversor de moeda: REAL para DÓLAR
+
+ENUNCIADO:
+Escreva um programa em Java que receba um valor em reais (R$)
+e a cotação atual do Dólar.
+O programa deve exibir quanto esse valor representa em Dólares (US$).
+
+Entrada: valor em reais e cotação do dólar.
+
+Processamento: dolar = reais / cotacao
+
+Regras do problema:
+1) obter o valor em reais e a cotação do dólar
+2) calcular a conversão;
+3) exibir o resultado para o usuário;

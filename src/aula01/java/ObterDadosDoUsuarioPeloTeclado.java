@@ -1,4 +1,4 @@
-package aula01;
+package aula01.java;
 
 import java.util.Scanner;
 

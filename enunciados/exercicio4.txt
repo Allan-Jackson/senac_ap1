@@ -1,0 +1,19 @@
+EXERCÍCIO 4:
+Cálculo de salário com comissão
+
+ENUNCIADO:
+Uma empresa paga um salário fixo de R$ 2.000,00
+mais uma comissão de 15% sobre o total de vendas efetuadas pelo vendedor.
+Receba o total de vendas do mês e exiba o salário final.
+
+Entrada: valor em reais e cotação do dólar.
+
+Processamento: total = 2000 + (vendas * 0.15).
+
+comissão: 15% do total de vendas
+salário fixo: R$ 2000
+
+Regras do problema:
+1) obter o número total de vendas
+2) calcular o valor do salário com a comissão acrescida
+3) exibir o resultado para o usuário;

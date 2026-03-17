@@ -1,5 +1,5 @@
 EXERCÍCIO 2:
-Divisão de Conta em um Bar
+Média aritmética de 3 números
 
 ENUNCIADO:
 Escreva um programa em Java para calcular a média aritmética de 3 notas.

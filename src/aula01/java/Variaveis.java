@@ -1,4 +1,4 @@
-package aula01;
+package aula01.java;
 
 public class Variaveis {
     public static void main(String[] args) {

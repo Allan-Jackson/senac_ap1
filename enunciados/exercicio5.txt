@@ -1,0 +1,20 @@
+EXERCÍCIO 5:
+Cálculo de área e perímetro de um retângulo
+
+ENUNCIADO: Escreva um programa que leia a base e a altura de um retângulo e exiba sua área e seu perímetro.
+
+Entrada: base e altura
+
+Processamento:
+- calcular a área:
+- calcular o perímetro:
+
+
+Saída:
+- exibir a área e o perímetro para o usuário
+
+Regras do problema:
+1) obter a base e a altura
+2) calcular a área: base * altura
+3) calcular o perímetro: 2 * base + 2 * altura
+3) exibir o resultado para o usuário;
