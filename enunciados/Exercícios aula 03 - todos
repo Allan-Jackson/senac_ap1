@@ -1,0 +1,89 @@
+Exercício 1 – Verifica dia da Semana
+1-Escreva um programa em Java que solicite ao usuário a entrada de um número inteiro de 1 a 7, representando os dias da semana, conforme a tabela abaixo:
+1 → Domingo
+2 → Segunda-feira
+3 → Terça-feira
+4 → Quarta-feira
+5 → Quinta-feira
+6 → Sexta-feira
+7 → Sábado
+O programa deve utilizar estruturas condicionais (if, else if, else) para  verificar o valor informado e exibir uma das seguintes mensagens:
+"Fim de semana" para os dias 1 (Domingo) e 7 (Sábado)
+"Dia comercial" para os dias de 2 a 6 (Segunda a Sexta)
+"Dia inválido" caso o número informado não esteja entre 1 e 7
+Requisitos:
+O programa deve ler o valor pelo teclado.
+Validar a entrada do usuário.
+Exibir a mensagem correspondente no console.
+
+Exercício 2 – Classificação de Idade
+Escreva um programa em Java que solicite ao usuário a entrada de uma idade (número inteiro).
+O programa deve classificar a idade informada de acordo com as regras abaixo:
+0 a 12 → "Criança"
+13 a 17 → "Adolescente"
+18 a 59 → "Adulto"
+60 ou mais → "Idoso"
+Idade negativa → "Idade inválida"
+Requisitos:
+Utilizar apenas if, else if e else.
+Validar valores negativos.
+Exemplo:
+Digite a idade: 25
+Adulto
+
+Exercício 3 – Cálculo de Média e Situação do Aluno
+Crie um programa que receba duas notas (valores decimais) de um aluno e calcule a média.
+Com base na média, o programa deve exibir:
+Média maior ou igual a 7 → "Aprovado"
+Média entre 5 e 6.9 → "Recuperação"
+Média menor que 5 → "Reprovado"
+Requisitos:
+Utilizar apenas if, else if e else.
+Calcular a média corretamente.
+Considerar que as notas variam de 0 a 10 (não é obrigatório validar).
+Exemplo:
+Digite a primeira nota: 6
+Digite a segunda nota: 8
+Aprovado
+Exercício 4 – Rodízio de Veículos (São Paulo)
+Escreva um programa em Java que solicite ao usuário o último dígito da placa de um veículo (um número inteiro de 0 a 9) e o dia da semana (também representado por um número de 1 a 5), considerando apenas dias úteis:
+1 → Segunda-feira
+2 → Terça-feira
+3 → Quarta-feira
+4 → Quinta-feira
+5 → Sexta-feira
+O programa deve utilizar if, else if e else para verificar se o veículo está impedido de circular naquele dia, de acordo com as regras do rodízio de veículos da cidade de São Paulo:
+Segunda-feira (1): placas terminadas em 1 e 2
+Terça-feira (2): placas terminadas em 3 e 4
+Quarta-feira (3): placas terminadas em 5 e 6
+Quinta-feira (4): placas terminadas em 7 e 8
+Sexta-feira (5): placas terminadas em 9 e 0
+O programa deve exibir uma das seguintes mensagens:
+"Rodízio ativo: veículo não pode circular"
+"Dia ou placa inválidos" (caso os valores informados estejam fora dos intervalos esperados)
+Requisitos:
+Utilizar apenas if, else if e else.
+Validar se o dia está entre 1 e 5.
+Validar se o dígito da placa está entre 0 e 9.
+Exemplo de execução:
+Digite o último dígito da placa: 4
+Digite o dia da semana (1 a 5): 2
+Rodízio ativo: veículo não pode circular
+Exercício 5 – Desconto em Compra (Teste Composto)
+Escreva um programa em Java que solicite ao usuário o valor total de uma compra e a forma de pagamento:
+1 → Dinheiro
+2 → Cartão
+O programa deve utilizar testes compostos (condições com operadores lógicos && e ||) com if, else if e else para aplicar as seguintes regras de desconto:
+Se o valor da compra for maior ou igual a 100 e o pagamento for em dinheiro → aplicar 10% de desconto
+Se o valor da compra for maior ou igual a 100 e o pagamento for em cartão → aplicar 5% de desconto
+Se o valor da compra for menor que 100 → não há desconto
+O programa deve exibir o valor final da compra e uma mensagem indicando se houve desconto.
+Requisitos:
+Utilizar apenas if, else if e else.
+Utilizar operadores lógicos (&&, ||) para formar condições compostas.
+Validar a forma de pagamento (apenas 1 ou 2).
+Exemplo de execução:
+Digite o valor da compra: 150
+Forma de pagamento (1-Dinheiro / 2-Cartão): 1
+Desconto aplicado!
+Valor final: 135.0
